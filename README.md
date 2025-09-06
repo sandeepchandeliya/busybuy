@@ -31,7 +31,7 @@ Buy Busy is a responsive e-commerce web application built with React. It feature
 ---
 
 ## Folder Structure
-
+```bash
 src/
 ├── components/
 │ ├── Card.jsx
