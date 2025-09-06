@@ -1,0 +1,102 @@
+
+.navbarMain {
+  background: linear-gradient(to left, #00ffff, #ff02ff);
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  font-weight: 600;
+  font-size: 1.3rem;
+  color: white;
+  padding: 0 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+
+.title {
+  margin-left: 1rem;
+}
+
+.title a {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.title:hover {
+  color: black;
+}
+
+
+.link {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  margin-right: 1rem;
+}
+
+
+.navItem {
+  text-decoration: none;
+  color: inherit;
+  padding: 0.4rem 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: color 0.2s ease;
+}
+
+.navItem:hover,
+.signOutBtn:hover,
+.title:hover {
+  color: #000;
+}
+
+
+.signOutBtn {
+  background: none;
+  border: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  padding: 0.4rem 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: color 0.2s ease;
+}
+
+
+@media (max-width: 768px) {
+  .navbarMain {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    padding: 1rem;
+    font-size: 1.1rem;
+  }
+
+  .link {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+    margin: 0;
+    width: 100%;
+    margin-top: 1rem;
+  }
+
+  .title {
+    margin-left: 0;
+    margin-bottom: 0.5rem;
+  }
+
+  .navItem,
+  .signOutBtn {
+    width: 100%;
+  }
+}

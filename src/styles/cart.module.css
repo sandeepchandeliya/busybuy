@@ -1,0 +1,85 @@
+.mainContainer {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: auto;
+  background: #fafafa;
+  border-radius: 12px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.greeting {
+  font-size: 1.5rem;
+  /* color: #333; */
+  color: #B771E5;
+}
+
+.greeting span {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #666;
+}
+
+.summaryBox {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.summarySection {
+  flex: 1;
+  min-width: 200px;
+}
+
+.removeAll,
+.purchaseAll {
+  margin-top: 0.5rem;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.removeAll {
+  background-color: #ff6b6b;
+  color: white;
+}
+
+.removeAll:hover {
+  background-color: #e74c3c;
+}
+
+.purchaseAll {
+  background-color: #27ae60;
+  color: white;
+}
+
+.purchaseAll:hover {
+  background-color: #219653;
+}
+
+.emptyCart {
+  text-align: center;
+  color: #999;
+  font-size: 1.25rem;
+  margin-top: 2rem;
+}
+
+.itemContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}

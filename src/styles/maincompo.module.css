@@ -1,0 +1,21 @@
+.mainContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem;
+  margin-right: 3%;
+}
+
+.left {
+  
+  width: 250px;
+  flex-shrink: 0;
+}
+
+.right {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  
+}

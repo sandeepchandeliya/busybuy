@@ -1,0 +1,59 @@
+.orderContainer {
+  margin-bottom: 2rem;
+  background: #fdfdfd;
+  padding: 1.5rem;
+  border: 1px solid #FF9494;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.03);
+  
+}
+
+.orderDate {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  
+  color: #CCA8E9;
+}
+
+.orderTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.orderTable thead {
+  
+  background-color: #FFE3E1;
+}
+
+.orderTable th,
+.orderTable td {
+  padding: 0.75rem 1rem;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.orderTable th {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.orderTable td {
+  color: #555;
+}
+
+.orderTable tr:last-child td {
+  border-bottom: none;
+}
+
+.totalLabel {
+  font-weight: 600;
+  text-align: right;
+  padding-right: 1rem;
+}
+
+.totalAmount {
+  font-weight: bold;
+  color: #27ae60;
+}
