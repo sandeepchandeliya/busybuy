@@ -1,36 +1,42 @@
-# Buy Busy - E-Commerce React App
+# 🛍️ BusyBuy
 
-## Overview
+[![React](https://img.shields.io/badge/Frontend-React-blue)](https://reactjs.org/)
+[![Redux](https://img.shields.io/badge/State-Redux%20Toolkit-purple)](https://redux-toolkit.js.org/)
+[![Firebase](https://img.shields.io/badge/Backend-Firebase-orange)](https://firebase.google.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-Buy Busy is a responsive e-commerce web application built with React. It features product browsing, filtering by price and category, user authentication, and shopping cart management using React Context API and Firebase Firestore.
+BusyBuy is a modern **e-commerce web application** built with React, Redux Toolkit, and Firebase.  
+It provides users with a seamless shopping experience — including product browsing, filtering, cart management, authentication, and order history.  
 
----
-
-## Features
-
-- Browse products with images, prices, and categories
-- Search products by name
-- Filter products by price range and category
-- User authentication (Sign In / Sign Up)
-- Add/remove products to/from cart
-- Adjust product quantity in the cart
-- View order history with detailed order information
-- Responsive and modern UI with FontAwesome icons
+This project is designed with clean UI/UX and responsive design principles to make it **resume-ready** and a **portfolio highlight**.
 
 ---
 
-## Tech Stack
+## ✨ Features
 
-- React.js (Functional Components & Hooks)
-- React Router v6 (Navigation)
-- Redux-toolkit (State management)
-- Firebase Firestore (Backend database)
-- CSS Modules (Component-scoped styles)
-- FontAwesome (Icons)
+✅ User authentication (Sign Up / Sign In)  
+✅ Product listing with images, prices, and categories  
+✅ Search & filter by name, category, or price  
+✅ Shopping cart with quantity management  
+✅ Order history with details of past purchases  
+✅ Responsive modern UI (desktop & mobile)  
+✅ Built with modular architecture (scalable & maintainable)  
 
 ---
 
-## Folder Structure
+## 🛠️ Tech Stack
+
+- **Frontend**: React.js, React Router v6, CSS Modules  
+- **State Management**: Redux Toolkit  
+- **Backend & Database**: Firebase Firestore  
+- **Icons**: FontAwesome  
+- **Build Tool**: Vite  
+
+---
+
+## 📂 Project Structure
+
+
 ```bash
 src/
 ├── components/
@@ -61,11 +67,31 @@ src/
 │ └── navbar.module.css
 ├── App.jsx
 └── index.html
-
+```
 ---
 
-## Installation And Running
 
-run command--> npm install
-then run--> npm run dev
-open this link--> http://localhost:5173/
+## 🚀 Getting Started
+
+Follow these steps to run BusyBuy locally:
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/sandeepchandeliya/busybuy.git
+cd busybuy
+```
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Start the dev server
+
+```bash
+npm run dev
+```
+
+
+
